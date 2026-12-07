@@ -1,0 +1,32 @@
+@startuml c4-component
+!include <C4/C4_Component>
+
+title rmu-mfe-wiki - Components
+
+System_Ext(shell, "rmu-mfe-shell", "Host application: layout, theme, language and routes to the remotes.")
+
+System_Boundary(wiki, "rmu-mfe-wiki") {
+  Component(remote, "Remote entry", "Webpack Module Federation", "Exposes the application to the shell as wiki/WikiApp.")
+  Component(app, "Application and routes", "React Router", "Maps /wiki and /wiki/<section>/<page> to a page, loaded on demand.")
+  Component(index_page, "Index page", "React, MUI", "Lists the sections and their guides as cards.")
+  Component(guide_page, "Guide page", "React, MUI", "Shows one guide in the chosen language, with its notices and table of contents.")
+  Component(catalog, "Content catalog", "TypeScript", "Indexes the Markdown files by language, section and page, from their headers.")
+  Component(resolvers, "Link and image resolvers", "TypeScript", "Turn relative links into wiki routes and image paths into bundled files.")
+  Component(content, "Content", "Markdown, SVG", "Guides of content/<language>/<section>/ and images of content/images/, bundled at build time.")
+  Component(shared_lib, "Shared library", "rmu-react-shared-lib", "Markdown renderer, breadcrumbs, panels and the root of the remote, bundled into it.")
+}
+
+Rel(shell, remote, "Loads wiki-app.js and mounts", "Module Federation")
+Rel(remote, app, "Renders")
+Rel(app, index_page, "Routes to")
+Rel(app, guide_page, "Routes to")
+Rel(index_page, catalog, "Reads sections, titles and summaries from")
+Rel(guide_page, catalog, "Finds the guide and its translation status in")
+Rel(guide_page, resolvers, "Resolves links and images with")
+Rel(catalog, content, "Reads every guide of")
+Rel(resolvers, content, "Maps the images of")
+Rel(index_page, shared_lib, "Builds its screen with")
+Rel(guide_page, shared_lib, "Renders the Markdown with")
+
+SHOW_LEGEND()
+@enduml
