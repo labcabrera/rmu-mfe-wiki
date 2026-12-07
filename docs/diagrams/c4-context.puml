@@ -1,0 +1,18 @@
+@startuml c4-context
+!include <C4/C4_Context>
+
+title rmu-mfe-wiki - System context
+
+Person(reader, "Reader", "Anyone, signed in or not, who reads the guides of the mechanics.")
+Person(author, "Author", "Writes and translates the guides as Markdown files of the repository.")
+System(wiki, "rmu-mfe-wiki", "Micro frontend for the public wiki of RMU Engine. Its guides are bundled at build time.")
+System_Ext(shell, "rmu-mfe-shell", "Host application: layout, theme, language and routes to the remotes.")
+System_Ext(assets, "rmu-mfe-assets", "Static translations of the interface texts.")
+
+Rel(reader, shell, "Opens /wiki in", "HTTPS")
+Rel(shell, wiki, "Loads and mounts under /wiki, without sign-in", "Module Federation")
+Rel(shell, assets, "Loads the interface texts of the wiki from", "HTTPS")
+Rel(author, wiki, "Adds guides and images to content/", "Git")
+
+SHOW_LEGEND()
+@enduml
