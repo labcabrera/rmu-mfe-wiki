@@ -155,7 +155,7 @@ If in the same phase you **enter and leave the reach** of an enemy, or move arou
 - **Initiative ties are simultaneous**: both attacks are resolved and neither cancels the other (Core Law §8.3, _Initiative Phase_).
 - **Lowering your initiative on purpose** is legal: you can wait to see what the other side does, but for the rest of the round you keep the lowered initiative.
 - **Use the held action** for the classic "I wait for him with my spear". It is the book's tool for letting the one who waits strike first.
-- **Check the app's list** of pending actions for the phase and their initiative order: it warns when someone with low initiative is about to resolve before someone with higher initiative.
+- **Check the app's list** of pending actions for the phase and their initiative order: resolve the highest initiative first, because the app does not warn when someone goes ahead of their turn.
 
 ## 7. Faster rounds (optional rule) {#faster-rounds}
 
@@ -183,4 +183,4 @@ The app tracks AP, penalties and results, but **it has no map**: it does not kno
 | Blocking the way                                               | No                                          | Opposed Running maneuver                                                       |
 | Attacking from the flank or from behind                        | No                                          | Position in the attack modifiers                                               |
 | Held action                                                    | Keeps the action with its maximum AP        | When the condition is met                                                      |
-| Initiative order within the phase                              | Warns if someone resolves out of order      | Follow it                                                                      |
+| Initiative order within the phase                              | Sorts the actors, without a warning         | Follow it                                                                      |
