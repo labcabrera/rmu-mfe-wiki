@@ -154,7 +154,7 @@ Si en una misma fase **entras y sales del alcance** de un enemigo, o le rodeas d
 - **Los empates de iniciativa son simultáneos**: los dos ataques se resuelven y ninguno anula al otro (Core Law §8.3, _Initiative Phase_).
 - **Bajar la iniciativa a propósito** es legal: puedes esperar a ver qué hace el otro, pero el resto del asalto sigues con la iniciativa rebajada.
 - **Usa la acción retenida** para el clásico «le espero con la lanza». Es la herramienta del libro para que el que espera golpee primero.
-- **Mira la lista de la app** de acciones pendientes de la fase y su orden por iniciativa: avisa si alguien de iniciativa baja va a resolver antes que otro de iniciativa más alta.
+- **Mira la lista de la app** de acciones pendientes de la fase y su orden por iniciativa: resuelve primero las de iniciativa más alta, porque la app no avisa si alguien se adelanta.
 
 ## 7. Asaltos rápidos (regla opcional) {#faster-rounds}
 
@@ -182,4 +182,4 @@ La app lleva los PA, las penalizaciones y los resultados, pero **no tiene mapa**
 | Cortar el paso                                                      | No                                          | Maniobra enfrentada de Correr                                                   |
 | Atacar por el flanco o por la espalda                               | No                                          | Posición en los modificadores del ataque                                        |
 | Acción retenida                                                     | Guarda la acción con sus PA máximos         | Cuándo se cumple la condición                                                   |
-| Orden de iniciativa dentro de la fase                               | Avisa si alguien resuelve fuera de orden    | Respetarlo                                                                      |
+| Orden de iniciativa dentro de la fase                               | Ordena los actores, sin avisar              | Respetarlo                                                                      |
